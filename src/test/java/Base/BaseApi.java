@@ -1,22 +1,24 @@
 package Base;
+//import com.api.utilities.ConfigReader;
 
-import io.restassured.http.ContentType;
 import io.restassured.specification.RequestSpecification;
 
 import io.restassured.RestAssured;
-import org.testng.annotations.BeforeClass;
 
 public class BaseApi
 
 {
-    public RequestSpecification request;
+    public static RequestSpecification getRequestSpecification() {
 
+        RestAssured.baseURI = com.api.utilities.ConfigReader.getProperty("baseUrl");
 
- @BeforeClass
- public void setUp() {
+        return RestAssured
 
-     RestAssured.baseURI= com.api.utilities.ConfigReader.getProperties("baseUrl");
+                .given()
 
+                .header("Content-Type", "application/json");
 
     }
+
 }
+

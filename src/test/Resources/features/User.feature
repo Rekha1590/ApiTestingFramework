@@ -1,7 +1,6 @@
 
 Feature: user API
 
- @Test
 Scenario:Verify login API
 
   Given User is on login page
