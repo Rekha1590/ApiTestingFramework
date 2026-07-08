@@ -59,6 +59,71 @@
 
         </dependency>
 
+        <dependency>
+
+            <groupId>io.cucumber</groupId>
+
+            <artifactId>cucumber-java</artifactId>
+
+            <version>7.18.0</version>
+
+        </dependency>
+
+        <dependency>
+
+            <groupId>io.cucumber</groupId>
+
+            <artifactId>cucumber-testng</artifactId>
+
+            <version>7.18.0</version>
+
+        </dependency>
+        <dependency>
+
+            <groupId>org.apache.logging.log4j</groupId>
+
+            <artifactId>log4j-api</artifactId>
+
+            <version>2.24.1</version>
+
+        </dependency>
+
+        <dependency>
+
+            <groupId>org.apache.logging.log4j</groupId>
+
+            <artifactId>log4j-core</artifactId>
+
+            <version>2.24.1</version>
+
+        </dependency>
+        <!-- Extent Report -->
+
+        <dependency>
+
+            <groupId>com.aventstack</groupId>
+
+            <artifactId>extentreports</artifactId>
+
+            <version>5.1.2</version>
+
+        </dependency>
+
+        <dependency>
+
+            <groupId>org.projectlombok</groupId>
+
+            <artifactId>lombok</artifactId>
+
+            <version>1.18.42</version>
+
+            <scope>provided</scope>
+
+        </dependency>
+
+
+
+
     </dependencies>
 
 </project>

@@ -1,21 +1,24 @@
 package Base;
+//import com.api.utilities.ConfigReader;
 
-import io.restassured.http.ContentType;
 import io.restassured.specification.RequestSpecification;
 
 import io.restassured.RestAssured;
+
 public class BaseApi
 
 {
-    public RequestSpecification request;
+    public static RequestSpecification getRequestSpecification() {
 
-    public void BaseAPI() {
+        RestAssured.baseURI = com.api.utilities.ConfigReader.getProperty("baseUrl");
 
-        request = RestAssured.given()
+        return RestAssured
 
-                .baseUri("https://reqres.in")
+                .given()
 
-                .contentType(ContentType.JSON);
+                .header("Content-Type", "application/json");
 
     }
+
 }
+
